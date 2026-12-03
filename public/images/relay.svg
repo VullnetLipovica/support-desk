@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="title desc">
+  <title id="title">Relay logo concept</title>
+  <desc id="desc">Connected conversation bubbles form a clear support and handoff symbol beside the Relay wordmark.</desc>
+  <rect x="18" y="19" width="112" height="112" rx="27" fill="#302b48"/>
+  <path d="M41 49a10 10 0 0 1 10-10h35a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H69L56 90v-11h-5a10 10 0 0 1-10-10z" fill="#f3f0ff"/>
+  <path d="M57 71a9 9 0 0 1 9-9h28a9 9 0 0 1 9 9v17a9 9 0 0 1-9 9H81L69 106v-9h-3a9 9 0 0 1-9-9z" fill="#92e2cc"/>
+  <circle cx="60" cy="56" r="3" fill="#796ac6"/>
+  <circle cx="73" cy="56" r="3" fill="#796ac6"/>
+  <circle cx="86" cy="56" r="3" fill="#796ac6"/>
+  <path d="M70 80h22" stroke="#302b48" stroke-linecap="round" stroke-width="4"/>
+  <text x="158" y="91" fill="#302b48" font-family="Manrope, Avenir Next, Arial, sans-serif" font-size="61" font-weight="700" letter-spacing="-3">relay</text>
+  <circle cx="317" cy="83" r="5" fill="#796ac6"/>
+  <text x="162" y="117" fill="#777386" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="2.2">SUPPORT, IN SYNC</text>
+</svg>
